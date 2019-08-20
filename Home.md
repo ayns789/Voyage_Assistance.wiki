@@ -1,3 +1,5 @@
+![](https://ibb.co/mh5m0V)
+
 # **Bienvenue sur le wiki de _Voyage_Assistance_ !**
 
 ## 1. Présentation
