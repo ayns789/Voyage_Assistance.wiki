@@ -1,4 +1,4 @@
-# _**Bienvenue sur le wiki de Voyage_Assistance !**_
+# **Bienvenue sur le wiki de _Voyage_Assistance_ !**
 
 ## Présentation
 
