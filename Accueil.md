@@ -1,13 +1,13 @@
 # **Bienvenue sur le wiki de _Voyage_Assistance_ !**
 
-## Présentation
+1. ## Présentation
 
-## Ressources projet
+2. ## Ressources projet
 
-## Personae
+3. ## Personae
 
-## Principales caractéristiques
+4. ## Principales caractéristiques
 
-## Epics / Issues
+5. ## Epics / Issues
 
-## Mockup
+6. ## Mockup
