@@ -1,4 +1,4 @@
-![logo](https://image.ibb.co/gLj1Zq/logoVA.png | width=100)
+
 <img width="200" alt="portfolio_view" src="https://image.ibb.co/gLj1Zq/logoVA.png">
 
 # **Bienvenue sur le wiki de _Voyage_Assistance_ !**
