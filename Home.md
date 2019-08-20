@@ -1,6 +1,6 @@
 # **Bienvenue sur le wiki de _Voyage_Assistance_ !** 
 <p align="center">
-  <img width="200" alt="portfolio_view" src="https://image.ibb.co/gLj1Zq/logoVA.png"> <img width="460" height="300" src="http://www.fillmurray.com/460/300">
+   <img width="460" height="300" src="http://www.fillmurray.com/460/300">
 </p>
 ## 1. Présentation
 
@@ -11,9 +11,9 @@
 ***
 
 > Dans le cadre du développement de leur site, j'ai été missionné en tant que prestataire pour porter ce projet au domaine du digital.
-
+<p align="center">
 ![développeur web au travail](http://clippss.free.fr/ordi/3%20(24).gif)
-
+</p>
 ## 2. Ressources projet
 
 ## 3. Personæ
