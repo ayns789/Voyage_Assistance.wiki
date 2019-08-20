@@ -1,5 +1,5 @@
 # **Bienvenue sur le wiki de _Voyage_Assistance_ !**
-`<span style="color:blue">some <em>blue</em> text</span>`
+<span style="color:blue">some <em>blue</em> text</span>
 ## 1. Présentation
 
 > Voyage Assistance, est une entreprise de villages vacances destinés aux personnes dépendantes physiquement.
