@@ -1,4 +1,4 @@
-![logo](https://image.ibb.co/gLj1Zq/logoVA.png =200x)
+![logo](https://image.ibb.co/gLj1Zq/logoVA.png){:height="36px" width="36px"}
 
 # **Bienvenue sur le wiki de _Voyage_Assistance_ !**
 
