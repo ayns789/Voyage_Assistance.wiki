@@ -2,7 +2,9 @@
 <img width="200" alt="portfolio_view" src="https://image.ibb.co/gLj1Zq/logoVA.png">
 
 # **Bienvenue sur le wiki de _Voyage_Assistance_ !**
-
+<p align="center">
+  <img width="460" height="300" src="http://www.fillmurray.com/460/300">
+</p>
 ## 1. Présentation
 
 > Voyage Assistance, est une entreprise de villages vacances destinés aux personnes dépendantes physiquement.
