@@ -2,6 +2,7 @@
 <p align="center">
    <img width="460" height="300" src="http://www.fillmurray.com/460/300">
 </p>
+
 ## 1. Présentation
 
 > Voyage Assistance, est une entreprise de villages vacances destinés aux personnes dépendantes physiquement.
