@@ -11,6 +11,7 @@
 <p align="center">
 <img width="200" alt="portfolio_view" src="https://image.ibb.co/gLj1Zq/logoVA.png">
 </p>
+
 ***
 
 > Dans le cadre du développement de leur site, j'ai été missionné en tant que prestataire pour porter ce projet au domaine du digital.
