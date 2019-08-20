@@ -7,9 +7,9 @@
 > Voyage Assistance, est une entreprise de villages vacances destinés aux personnes dépendantes physiquement.
 
 > Ce sont des structures qui sont équipées médicalement et humainement pour les recevoir.
-
+<p align="center">
 <img width="200" alt="portfolio_view" src="https://image.ibb.co/gLj1Zq/logoVA.png">
-
+</p>
 ***
 
 > Dans le cadre du développement de leur site, j'ai été missionné en tant que prestataire pour porter ce projet au domaine du digital.
