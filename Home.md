@@ -2,7 +2,9 @@
 <p align="center">
    <img width="460" height="300" src="http://www.fillmurray.com/460/300">
 </p>
-
+<p align="center">
+<img src="https://github.com/Frank-readresolve/masterpiece/raw/master/project-resources/images/starter-kit.gif" width="120" alt="Starter kit">
+</p>
 ## 1. Présentation
 
 > Voyage Assistance, est une entreprise de villages vacances destinés aux personnes dépendantes physiquement.
