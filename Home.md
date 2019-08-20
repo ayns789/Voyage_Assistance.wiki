@@ -13,6 +13,10 @@
 ***
 
 > Dans le cadre du développement de leur site, j'ai été missionné en tant que prestataire pour porter ce projet au domaine du digital.
+
+<p align="center">
+<img src="http://clippss.free.fr/ordi/3%20(24).gif" width="120" alt="Starter kit">
+</p>
 <p align="center">
 ![développeur web au travail](http://clippss.free.fr/ordi/3%20(24).gif)
 </p>
