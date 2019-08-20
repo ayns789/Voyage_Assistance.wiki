@@ -17,9 +17,7 @@
 <p align="center">
 <img src="http://clippss.free.fr/ordi/3%20(24).gif" width="120" alt="développeur web au travail">
 </p>
-<p align="center">
-![](http://clippss.free.fr/ordi/3%20(24).gif)
-</p>
+
 ## 2. Ressources projet
 
 ## 3. Personæ
