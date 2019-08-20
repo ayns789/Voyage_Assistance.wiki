@@ -2,9 +2,15 @@
 
 ## 1. Présentation
 
+> Voyage Assistance, est une entreprise de villages vacances destinés aux personnes dépendantes physiquement.
+
+> Ce sont des structures qui sont équipées médicalement et humainement pour les recevoir.
+
+> Dans le cadre du développement de leur site, j'ai été missionné en tant que prestataire pour développer une API en ce sens.
+
 ## 2. Ressources projet
 
-## 3. Personae
+## 3. Personæ
 
 ## 4. Principales caractéristiques
 
