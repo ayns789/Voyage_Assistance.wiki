@@ -1,4 +1,4 @@
-# **Bienvenue sur le wiki de `<span style="color:red">`_Voyage_Assistance_`</span>` !**
+# **Bienvenue sur le wiki de _Voyage_Assistance_ !**
 
 ## 1. Présentation
 
