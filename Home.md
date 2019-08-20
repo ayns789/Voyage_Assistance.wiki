@@ -15,7 +15,7 @@
 ***
 
 > Dans le cadre du développement de leur site, j'ai été missionné en tant que prestataire pour porter ce projet au domaine du digital.
-<img align="center" src="http://clippss.free.fr/ordi/3%20(24).gif" alt="développeur web au travail"/>
+<span style="display:block;text-align:center">![Test Automation]Automated-Testing.png)</span>
 ![développeur web au travail](http://clippss.free.fr/ordi/3%20(24).gif)
 
 ## 2. Ressources projet
