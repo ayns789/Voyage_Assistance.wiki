@@ -6,6 +6,8 @@
 
 > Ce sont des structures qui sont équipées médicalement et humainement pour les recevoir.
 
+***
+
 > Dans le cadre du développement de leur site, j'ai été missionné en tant que prestataire pour porter ce projet au domaine du digital.
 
 ## 2. Ressources projet
