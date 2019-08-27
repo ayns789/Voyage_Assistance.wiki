@@ -31,3 +31,7 @@
 ## 5. Epics / Issues
 
 ## 6. Mockup
+
+[Maquette desktop](https://marvelapp.com/a6h4774/screen/50170044)
+
+[Maquette mobile](https://marvelapp.com/53g2efg/screen/50346161)
