@@ -2,9 +2,7 @@
 <img src="https://image.ibb.co/gLj1Zq/logoVA.png" width="120" alt="logo de la société "Voyage Assistance">
 </p>
 
-<p align="left">
-<img src="https://image.ibb.co/gLj1Zq/logoVA.png" width="120" alt="logo de la société "Voyage Assistance">
-</p> # **Bienvenue sur le wiki de _Voyage_Assistance_ !** 
+# **Bienvenue sur le wiki de _Voyage_Assistance_ !** 
 <p align="center">
    <img width="460" height="300" src="http://www.fillmurray.com/460/300">
 </p>
