@@ -31,6 +31,8 @@
 
 ## 5. Epics / Issues
 
+[voir les epics/issues](https://github.com/ayns789/Voyage_Assistance/wiki/epics_issues)
+
 ## 6. Mockup
 
 [Maquette desktop](https://marvelapp.com/a6h4774/screen/50170044)
