@@ -36,5 +36,5 @@
 [Maquette mobile](https://marvelapp.com/53g2efg/screen/50346161)
 
 <p align="center">
-<img src="https://image.ibb.co/gLj1Zq/logoVA.png" width="120" alt="logo de la société "Voyage Assistance">
+<img src="https://image.ibb.co/gLj1Zq/logoVA.png" width="300" alt="logo de la société "Voyage Assistance">
 </p>
