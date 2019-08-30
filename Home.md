@@ -26,7 +26,11 @@
 
 ## 3. Personæ
 
-## 4. Principales caractéristiques
+## 4. Principales caractéristiques : 
+
+### 4.1 Recherche par critères / disponibilité des dates : 
+> La recherche de données selon des critères est une plus value dans une API.
+Ici les besoins de ces critères seront des thèmes et des dates.
 
 ## 5. Epics / Issues
 
