@@ -44,6 +44,16 @@ Ici les besoins de ces critères seront des thèmes et des dates de disponibilit
 
 > L'utilisation de JSON avec REST est cependant considérée comme une pratique exemplaire. Principalement, car contrairement à XML, la syntaxe de JSON est très proche de la plupart des langages de programmation, ce qui facilite son analyse dans presque tous les langages. Sans compter que JSON est également très facile à créer.
 
+### 4.4 UI :
+
+### 4.5 Navigation simple et fluide : 
+
+### 4.6 Sécurité / authentification : 
+
+### 4.7 Espace membres / gestion de rôles : 
+
+### 
+
 ## 5. Epics / Issues
 
 ## 6. Mockup
