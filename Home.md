@@ -1,7 +1,3 @@
-<p align="center">
-<img src="https://image.ibb.co/gLj1Zq/logoVA.png" width="120" alt="logo de la société "Voyage Assistance">
-</p>
-
 # **Bienvenue sur le wiki de _Voyage_Assistance_ !** 
 <p align="center">
    <img width="460" height="300" src="http://www.fillmurray.com/460/300">
@@ -38,3 +34,7 @@
 [Maquette desktop](https://marvelapp.com/a6h4774/screen/50170044)
 
 [Maquette mobile](https://marvelapp.com/53g2efg/screen/50346161)
+
+<p align="center">
+<img src="https://image.ibb.co/gLj1Zq/logoVA.png" width="120" alt="logo de la société "Voyage Assistance">
+</p>
