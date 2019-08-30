@@ -30,7 +30,12 @@
 
 ### 4.1 Recherche par critères / disponibilité des dates : 
 > La recherche de données selon des critères est une plus value dans une API.
-Ici les besoins de ces critères seront des thèmes et des dates.
+Ici les besoins de ces critères seront des thèmes et des dates de disponibilités.
+
+### 4.2 La pagination :
+> Naturellement, il peut arriver qu'il y ait d'énormes quantités de données, même s'il ne s'agit que des données modifiées. Afin de gérer efficacement ces informations, nous devons pouvoir spécifier que nous n’avons pas besoin de toutes les données modifiées en une seule séance, mais uniquement de la première page. Par exemple, de la taille d’un millier d’enregistrements de données.
+
+>  Une bonne API doit pouvoir limiter la quantité de données pouvant être reçue en une fois, ainsi que la fréquence des demandes de données. Elle devrait également être en mesure de notifier le nombre de «pages» de données restantes et permettre la navigation entre ces pages.
 
 ## 5. Epics / Issues
 
