@@ -1,7 +1,7 @@
 <div class="zoom">
-<p align="center">
+<div class="image" align="center">
 <img src="https://i.ibb.co/XLgcM6W/epic1.png" alt="logo de la société "Voyage Assistance">
-</p>
+</div>
 </div>
 
 <p align="center">
