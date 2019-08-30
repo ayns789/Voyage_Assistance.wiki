@@ -9,6 +9,7 @@ un âge ;
 et un récit (à la troisième personne) permettant de comprendre les buts poursuivis6 et les comportements observés.
 
 
+
 Activités – Ce que l’utilisateur fait, à quelle fréquence et dans quel volume.
 
 Attitudes – Ce que l’utilisateur pense du domaine du produit.
