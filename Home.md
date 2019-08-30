@@ -7,7 +7,7 @@
    <img width="460" height="300" src="http://www.fillmurray.com/460/300">
 </p>
 
-## <span style="color:red">1. Présentation</span>
+## { color: green }1. Présentation
 
 > Voyage Assistance, est une entreprise de villages vacances destinés aux personnes dépendantes physiquement.
 
