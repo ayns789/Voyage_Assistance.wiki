@@ -44,16 +44,15 @@ Ici les besoins de ces critères seront des thèmes et des dates de disponibilit
 
 > L'utilisation de JSON avec REST est cependant considérée comme une pratique exemplaire. Principalement, car contrairement à XML, la syntaxe de JSON est très proche de la plupart des langages de programmation, ce qui facilite son analyse dans presque tous les langages. Sans compter que JSON est également très facile à créer.
 
-### 4.4 UI :
+### 4.4 Navigation simple et fluide :
 > l’interface de l’application doit être attrayante, stimulante visuellement et thématisée de manière à correspondre au but et / ou à la personnalité de l’application.
 
-### 4.5 Navigation simple et fluide : 
+### 4.5 Sécurité / authentification : 
 
-### 4.6 Sécurité / authentification : 
+### 4.6 Espace membres / gestion de rôles : 
 
-### 4.7 Espace membres / gestion de rôles : 
-
-### 
+### 4.7 La documentation : 
+> L’importance d’une documentation solide pour l’API pour les projets d’intégration, est l’un des facteurs qui entraînent la réduction du temps d’implémentation et, par conséquent, des coûts du projet.
 
 ## 5. Epics / Issues
 
