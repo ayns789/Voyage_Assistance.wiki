@@ -54,6 +54,8 @@ Ici les besoins de ces critères seront des thèmes et des dates de disponibilit
 ### 4.7 La documentation : 
 > L’importance d’une documentation solide pour l’API pour les projets d’intégration, est l’un des facteurs qui entraînent la réduction du temps d’implémentation et, par conséquent, des coûts du projet.
 
+> En effet, cela permet une prise en main / maintenance plus aisée.
+
 ## 5. Epics / Issues
 
 ## 6. Mockup
