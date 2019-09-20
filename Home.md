@@ -1,6 +1,6 @@
 # **Bienvenue sur le wiki de _Voyage_Assistance_ !** 
 <p align="center">
-   <img width="460" height="300" src="https://ibb.co/s1KYJHS">
+   <img width="460" height="300" src="https://i.ibb.co/my9WF8s/img-Gugus-Prez.jpg" alt="img-Gugus-Prez">
 </p>
 
 ## 1. Présentation
