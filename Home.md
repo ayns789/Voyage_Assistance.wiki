@@ -1,6 +1,6 @@
 # **Bienvenue sur le wiki de _Voyage_Assistance_ !** 
 <p align="center">
-   <img width="460" height="300" src="http://www.fillmurray.com/460/300">
+   <img width="460" height="300" src="https://ibb.co/s1KYJHS">
 </p>
 
 ## 1. Présentation
