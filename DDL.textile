@@ -1,0 +1,394 @@
+drop table if exists T_ACCOUNT;
+
+drop table if exists T_ACCOUNT_ADDRESS;
+
+drop table if exists T_ACTIVITY;
+
+drop table if exists T_ADDRESS;
+
+drop table if exists T_BILL_DETAILS;
+
+drop table if exists T_BOOKING;
+
+drop table if exists T_CATEGORY;
+
+drop table if exists T_CIVILITY;
+
+drop table if exists T_CONTACT;
+
+drop table if exists T_COUNTRY;
+
+drop table if exists T_EMAIL;
+
+drop table if exists T_ESTABLISHMENT;
+
+drop table if exists T_ESTABLISHMENT_ACTIVITY;
+
+drop table if exists T_ESTABLISHMENT_SERVICE;
+
+drop table if exists T_MEDIA;
+
+drop table if exists T_NEWSLETTER;
+
+drop table if exists T_PHONE;
+
+drop table if exists T_REGION;
+
+drop table if exists T_ROLE;
+
+drop table if exists T_SERVICE;
+
+drop table if exists T_SPECIAL_ATTENTION;
+
+drop table if exists T_SUBJECT;
+
+/*==============================================================*/
+/* Table : T_ACCOUNT                                            */
+/*==============================================================*/
+create table T_ACCOUNT
+(
+   ACCOUNT_ID           numeric(8,0) not null,
+   ROLE_ID              numeric(8,0) not null,
+   CIVILITY_ID          numeric(8,0) not null,
+   FIRST_NAME           varchar(50) not null,
+   LAST_NAME            varchar(50) not null,
+   LOGIN_ACCOUNT        varchar(40) not null,
+   PASSWORD_ACCOUNT     varchar(15) not null,
+   primary key (ACCOUNT_ID)
+);
+
+/*==============================================================*/
+/* Table : T_ACCOUNT_ADDRESS                                    */
+/*==============================================================*/
+create table T_ACCOUNT_ADDRESS
+(
+   ADDRESS_ID           numeric(8,0) not null,
+   ACCOUNT_ID           numeric(8,0) not null,
+   primary key (ADDRESS_ID, ACCOUNT_ID)
+);
+
+/*==============================================================*/
+/* Table : T_ACTIVITY                                           */
+/*==============================================================*/
+create table T_ACTIVITY
+(
+   ACTIVITY_ID          numeric(8,0) not null,
+   CATEGORY_ACTIVITY    varchar(100) not null,
+   primary key (ACTIVITY_ID)
+);
+
+/*==============================================================*/
+/* Table : T_ADDRESS                                            */
+/*==============================================================*/
+create table T_ADDRESS
+(
+   ADDRESS_ID           numeric(8,0) not null,
+   REGION_ID            numeric(8,0) not null,
+   COUNTRY_ID           numeric(8,0) not null,
+   ESTABLISHMENT_ID     numeric(8,0),
+   STREET_NUMBER        varchar(6) not null,
+   STREET_NAME          varchar(50) not null,
+   CITY_NAME            varchar(50) not null,
+   POSTAL_CODE          varchar(8),
+   primary key (ADDRESS_ID)
+);
+
+/*==============================================================*/
+/* Table : T_BILL_DETAILS                                       */
+/*==============================================================*/
+create table T_BILL_DETAILS
+(
+   BILL_DETAILS_ID      numeric(8,0) not null,
+   BOOKING_ID           numeric(8,0) not null,
+   DATE_PAYMENT         datetime not null,
+   MEANS_PAYMENT        varchar(20) not null,
+   VALID_PAYMENT        integer not null,
+   PRICE_BOOKING        decimal not null,
+   ADDITIONAL_COSTS     decimal,
+   PRICE_TOTAL          decimal not null,
+   primary key (BILL_DETAILS_ID)
+);
+
+/*==============================================================*/
+/* Table : T_BOOKING                                            */
+/*==============================================================*/
+create table T_BOOKING
+(
+   BOOKING_ID           numeric(8,0) not null,
+   ACCOUNT_ID           numeric(8,0) not null,
+   ESTABLISHMENT_ID     numeric(8,0) not null,
+   DATE_BOOKING         datetime not null,
+   DATE_START_BOOKING   date not null,
+   DATE_END_BOOKING     date not null,
+   NUMBER_PERSONS       integer not null,
+   AVAILABILITY         integer not null,
+   primary key (BOOKING_ID)
+);
+
+/*==============================================================*/
+/* Table : T_CATEGORY                                           */
+/*==============================================================*/
+create table T_CATEGORY
+(
+   CATEGORY_ID          numeric(8,0) not null,
+   THEME                varchar(30) not null,
+   primary key (CATEGORY_ID)
+);
+
+/*==============================================================*/
+/* Table : T_CIVILITY                                           */
+/*==============================================================*/
+create table T_CIVILITY
+(
+   CIVILITY_ID          numeric(8,0) not null,
+   LIB_CIVILITY         varchar(20) not null,
+   primary key (CIVILITY_ID)
+);
+
+/*==============================================================*/
+/* Table : T_CONTACT                                            */
+/*==============================================================*/
+create table T_CONTACT
+(
+   CONTACT_ID           numeric(8,0) not null,
+   SUBJECT_ID           numeric(8,0) not null,
+   ACCOUNT_ID           numeric(8,0),
+   MESSAGE              text not null,
+   DATE_REQUEST         date not null,
+   DATE_TREATMENT       date,
+   primary key (CONTACT_ID)
+);
+
+/*==============================================================*/
+/* Table : T_COUNTRY                                            */
+/*==============================================================*/
+create table T_COUNTRY
+(
+   COUNTRY_ID           numeric(8,0) not null,
+   CODE_COUNRTY         varchar(5) not null,
+   LIB_COUNTRY          varchar(50) not null,
+   primary key (COUNTRY_ID)
+);
+
+/*==============================================================*/
+/* Table : T_EMAIL                                              */
+/*==============================================================*/
+create table T_EMAIL
+(
+   EMAIL_ID             numeric(8,0) not null,
+   ACCOUNT_ID           numeric(8,0),
+   ESTABLISHMENT_ID     numeric(8,0),
+   PROFESSIONAL         integer,
+   EMAIL                varchar(40) not null,
+   primary key (EMAIL_ID)
+);
+
+/*==============================================================*/
+/* Table : T_ESTABLISHMENT                                      */
+/*==============================================================*/
+create table T_ESTABLISHMENT
+(
+   ESTABLISHMENT_ID     numeric(8,0) not null,
+   CATEGORY_ID          numeric(8,0),
+   ADDRESS_ID           numeric(8,0) not null,
+   NAME_ESTABLISHMENT   varchar(100) not null,
+   DESCRIPTIVE          text,
+   CAPACITY             integer not null,
+   primary key (ESTABLISHMENT_ID)
+);
+
+/*==============================================================*/
+/* Table : T_ESTABLISHMENT_ACTIVITY                             */
+/*==============================================================*/
+create table T_ESTABLISHMENT_ACTIVITY
+(
+   ACTIVITY_ID          numeric(8,0) not null,
+   ESTABLISHMENT_ID     numeric(8,0) not null,
+   primary key (ACTIVITY_ID, ESTABLISHMENT_ID)
+);
+
+/*==============================================================*/
+/* Table : T_ESTABLISHMENT_SERVICE                              */
+/*==============================================================*/
+create table T_ESTABLISHMENT_SERVICE
+(
+   ESTABLISHMENT_ID     numeric(8,0) not null,
+   SERVICE_ID           numeric(8,0) not null,
+   primary key (ESTABLISHMENT_ID, SERVICE_ID)
+);
+
+/*==============================================================*/
+/* Table : T_MEDIA                                              */
+/*==============================================================*/
+create table T_MEDIA
+(
+   MEDIA_ID             numeric(8,0) not null,
+   ACTIVITY_ID          numeric(8,0),
+   ESTABLISHMENT_ID     numeric(8,0),
+   SERVICE_ID           numeric(8,0),
+   PICTURE_CONTENT      blob not null,
+   primary key (MEDIA_ID)
+);
+
+/*==============================================================*/
+/* Table : T_NEWSLETTER                                         */
+/*==============================================================*/
+create table T_NEWSLETTER
+(
+   SUBSCRIBER_ID        numeric(8,0) not null,
+   EMAIL_SUBSCRIBER     varchar(40) not null,
+   primary key (SUBSCRIBER_ID)
+);
+
+/*==============================================================*/
+/* Table : T_PHONE                                              */
+/*==============================================================*/
+create table T_PHONE
+(
+   PHONE_ID             numeric(8,0) not null,
+   ESTABLISHMENT_ID     numeric(8,0),
+   ACCOUNT_ID           numeric(8,0),
+   PROFESSIONAL         integer,
+   NUM_PHONE            varchar(15) not null,
+   PHONE_TYPE           varchar(15) not null,
+   primary key (PHONE_ID)
+);
+
+/*==============================================================*/
+/* Table : T_REGION                                             */
+/*==============================================================*/
+create table T_REGION
+(
+   REGION_ID            numeric(8,0) not null,
+   COUNTRY_ID           numeric(8,0) not null,
+   CODE_REGION          varchar(5) not null,
+   LIB_REGION           varchar(50) not null,
+   primary key (REGION_ID)
+);
+
+/*==============================================================*/
+/* Table : T_ROLE                                               */
+/*==============================================================*/
+create table T_ROLE
+(
+   ROLE_ID              numeric(8,0) not null,
+   LIB_ROLE             varchar(20) not null,
+   primary key (ROLE_ID)
+);
+
+/*==============================================================*/
+/* Table : T_SERVICE                                            */
+/*==============================================================*/
+create table T_SERVICE
+(
+   SERVICE_ID           numeric(8,0) not null,
+   CATEGORY_SERVICE     varchar(100) not null,
+   primary key (SERVICE_ID)
+);
+
+/*==============================================================*/
+/* Table : T_SPECIAL_ATTENTION                                  */
+/*==============================================================*/
+create table T_SPECIAL_ATTENTION
+(
+   SPECIAL_ATTENTION_ID numeric(8,0) not null,
+   SERVICE_ID           numeric(8,0),
+   ACTIVITY_ID          numeric(8,0),
+   TITLE                varchar(100) not null,
+   REFERENCE            text not null,
+   primary key (SPECIAL_ATTENTION_ID)
+);
+
+/*==============================================================*/
+/* Table : T_SUBJECT                                            */
+/*==============================================================*/
+create table T_SUBJECT
+(
+   SUBJECT_ID           numeric(8,0) not null,
+   LIB_SUBJECT          varchar(20) not null,
+   primary key (SUBJECT_ID)
+);
+
+alter table T_ACCOUNT add constraint FK_IS_A foreign key (ROLE_ID)
+      references T_ROLE (ROLE_ID) on delete restrict on update restrict;
+
+alter table T_ACCOUNT add constraint FK_IS_OF_TYPE foreign key (CIVILITY_ID)
+      references T_CIVILITY (CIVILITY_ID) on delete restrict on update restrict;
+
+alter table T_ACCOUNT_ADDRESS add constraint FK_LIVE_IN foreign key (ADDRESS_ID)
+      references T_ADDRESS (ADDRESS_ID) on delete restrict on update restrict;
+
+alter table T_ACCOUNT_ADDRESS add constraint FK_LIVE_IN2 foreign key (ACCOUNT_ID)
+      references T_ACCOUNT (ACCOUNT_ID) on delete restrict on update restrict;
+
+alter table T_ADDRESS add constraint FK_ASSOCIATION_24 foreign key (ESTABLISHMENT_ID)
+      references T_ESTABLISHMENT (ESTABLISHMENT_ID) on delete restrict on update restrict;
+
+alter table T_ADDRESS add constraint FK_ASSOCIATION_25 foreign key (COUNTRY_ID)
+      references T_COUNTRY (COUNTRY_ID) on delete restrict on update restrict;
+
+alter table T_ADDRESS add constraint FK_IS_IN foreign key (REGION_ID)
+      references T_REGION (REGION_ID) on delete restrict on update restrict;
+
+alter table T_BILL_DETAILS add constraint FK_HAD foreign key (BOOKING_ID)
+      references T_BOOKING (BOOKING_ID) on delete restrict on update restrict;
+
+alter table T_BOOKING add constraint FK_ASSOCIATION_21 foreign key (ESTABLISHMENT_ID)
+      references T_ESTABLISHMENT (ESTABLISHMENT_ID) on delete restrict on update restrict;
+
+alter table T_BOOKING add constraint FK_MADE foreign key (ACCOUNT_ID)
+      references T_ACCOUNT (ACCOUNT_ID) on delete restrict on update restrict;
+
+alter table T_CONTACT add constraint FK_CONCERNED foreign key (SUBJECT_ID)
+      references T_SUBJECT (SUBJECT_ID) on delete restrict on update restrict;
+
+alter table T_CONTACT add constraint FK_CONTACTED foreign key (ACCOUNT_ID)
+      references T_ACCOUNT (ACCOUNT_ID) on delete restrict on update restrict;
+
+alter table T_EMAIL add constraint FK_ASSOCIATION_22 foreign key (ESTABLISHMENT_ID)
+      references T_ESTABLISHMENT (ESTABLISHMENT_ID) on delete restrict on update restrict;
+
+alter table T_EMAIL add constraint FK_JOIN_BY foreign key (ACCOUNT_ID)
+      references T_ACCOUNT (ACCOUNT_ID) on delete restrict on update restrict;
+
+alter table T_ESTABLISHMENT add constraint FK_ASSOCIATION_23 foreign key (ADDRESS_ID)
+      references T_ADDRESS (ADDRESS_ID) on delete restrict on update restrict;
+
+alter table T_ESTABLISHMENT add constraint FK_ASSOCIATION_26 foreign key (CATEGORY_ID)
+      references T_CATEGORY (CATEGORY_ID) on delete restrict on update restrict;
+
+alter table T_ESTABLISHMENT_ACTIVITY add constraint FK_POSSESSES foreign key (ACTIVITY_ID)
+      references T_ACTIVITY (ACTIVITY_ID) on delete restrict on update restrict;
+
+alter table T_ESTABLISHMENT_ACTIVITY add constraint FK_POSSESSES2 foreign key (ESTABLISHMENT_ID)
+      references T_ESTABLISHMENT (ESTABLISHMENT_ID) on delete restrict on update restrict;
+
+alter table T_ESTABLISHMENT_SERVICE add constraint FK_INCLUDES foreign key (ESTABLISHMENT_ID)
+      references T_ESTABLISHMENT (ESTABLISHMENT_ID) on delete restrict on update restrict;
+
+alter table T_ESTABLISHMENT_SERVICE add constraint FK_INCLUDES2 foreign key (SERVICE_ID)
+      references T_SERVICE (SERVICE_ID) on delete restrict on update restrict;
+
+alter table T_MEDIA add constraint FK_ARE_CONCERNED_BY foreign key (SERVICE_ID)
+      references T_SERVICE (SERVICE_ID) on delete restrict on update restrict;
+
+alter table T_MEDIA add constraint FK_CATALOG foreign key (ACTIVITY_ID)
+      references T_ACTIVITY (ACTIVITY_ID) on delete restrict on update restrict;
+
+alter table T_MEDIA add constraint FK_LIST foreign key (ESTABLISHMENT_ID)
+      references T_ESTABLISHMENT (ESTABLISHMENT_ID) on delete restrict on update restrict;
+
+alter table T_PHONE add constraint FK_HAVE foreign key (ACCOUNT_ID)
+      references T_ACCOUNT (ACCOUNT_ID) on delete restrict on update restrict;
+
+alter table T_PHONE add constraint FK_REGISTRED foreign key (ESTABLISHMENT_ID)
+      references T_ESTABLISHMENT (ESTABLISHMENT_ID) on delete restrict on update restrict;
+
+alter table T_REGION add constraint FK_SE_SITUE_DANS_ foreign key (COUNTRY_ID)
+      references T_COUNTRY (COUNTRY_ID) on delete restrict on update restrict;
+
+alter table T_SPECIAL_ATTENTION add constraint FK_ANNOTATES foreign key (SERVICE_ID)
+      references T_SERVICE (SERVICE_ID) on delete restrict on update restrict;
+
+alter table T_SPECIAL_ATTENTION add constraint FK_REFERTENCES foreign key (ACTIVITY_ID)
+      references T_ACTIVITY (ACTIVITY_ID) on delete restrict on update restrict;
