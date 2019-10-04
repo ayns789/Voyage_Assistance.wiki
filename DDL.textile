@@ -392,3 +392,6 @@ alter table T_SPECIAL_ATTENTION add constraint FK_ANNOTATES foreign key (SERVICE
 
 alter table T_SPECIAL_ATTENTION add constraint FK_REFERTENCES foreign key (ACTIVITY_ID)
       references T_ACTIVITY (ACTIVITY_ID) on delete restrict on update restrict;
+
+
+# <a href="https://github.com/ayns789/Voyage_Assistance/wiki">REVENIR A LA PAGE D'ACCUEIL</a>
