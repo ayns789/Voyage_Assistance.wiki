@@ -19,9 +19,13 @@
 </p>
 
 ## 2. Ressources projet
+
+<a href="https://github.com/ayns789/Voyage_Assistance/wiki/Use_Case">schémas use case</a>
+
 <a href="https://github.com/ayns789/Voyage_Assistance/wiki/MCD-MPD">MCD / MPD</a>
 
 <a href="https://github.com/ayns789/Voyage_Assistance/wiki/DDL">DDL</a>
+
 ## 3. Personæ
 
 ## 4. Principales caractéristiques : 
