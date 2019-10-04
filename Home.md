@@ -22,6 +22,8 @@
 
 <a href="https://github.com/ayns789/Voyage_Assistance/wiki/Use_Case">schémas use case</a>
 
+<a href="https://github.com/ayns789/Voyage_Assistance/wiki/diagramme_de_classe">diagramme de classe</a>
+
 <a href="https://github.com/ayns789/Voyage_Assistance/wiki/MCD-MPD">MCD / MPD</a>
 
 <a href="https://github.com/ayns789/Voyage_Assistance/wiki/DDL">DDL</a>
