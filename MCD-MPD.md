@@ -1,13 +1,13 @@
 <h1>MCD</h1>
 <br/>
 <p align="center">
-<img src="https://i.ibb.co/sH5XCWg/screen-MCD.jpg" alt="screen-MCD" border="0"> 
+<img src="https://i.ibb.co/PFZNLdQ/new-Screen-MCD.jpg" alt="new-Screen-MCD" border="0"> 
 </p>
 <br/>
 <h1>MPD</h1>
 <br/>
 <p align="center">
-<img src="https://i.ibb.co/yhQgXCM/screen-MPD.jpg" alt="screen-MPD" border="0">
+<img src="https://i.ibb.co/34F4nhH/new-Screen-MPD.jpg" alt="new-Screen-MPD" border="0">
 </p>
 <br/>
 
