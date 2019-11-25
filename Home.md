@@ -4,15 +4,11 @@
 </p>
 
 ## 1. Présentation
-
-> Voyage Assistance, est une entreprise de villages vacances destinés aux personnes dépendantes physiquement.
-
-> Ce sont des structures qui sont équipées médicalement et humainement pour les recevoir.
-
+> Sur ce wiki, est centralisé la plupart des infos viables au projet.
 
 ***
 
-> Dans le cadre du développement de leur site, j'ai été missionné en tant que prestataire pour porter ce projet au domaine du digital.
+> En effet, nous avons regroupé les modules Front et Back que vous aurez retrouvé sur la partie 'code', et ici des éléments de la conception du projet.
 
 <p align="center">
 <img src="http://clippss.free.fr/ordi/3%20(24).gif" width="120" alt="développeur web au travail">
