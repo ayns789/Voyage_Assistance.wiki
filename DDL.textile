@@ -1,3 +1,5 @@
+drop table if exists ASSOCIATION_25;
+
 drop table if exists T_ACCOUNT;
 
 drop table if exists T_ACCOUNT_ADDRESS;
@@ -13,8 +15,6 @@ drop table if exists T_BOOKING;
 drop table if exists T_CATEGORY;
 
 drop table if exists T_CIVILITY;
-
-drop table if exists T_CONTACT;
 
 drop table if exists T_COUNTRY;
 
@@ -38,9 +38,15 @@ drop table if exists T_ROLE;
 
 drop table if exists T_SERVICE;
 
-drop table if exists T_SPECIAL_ATTENTION;
-
-drop table if exists T_SUBJECT;
+/*==============================================================*/
+/* Table : ASSOCIATION_25                                       */
+/*==============================================================*/
+create table ASSOCIATION_25
+(
+   CATEGORY_ID          numeric(8,0) not null,
+   ESTABLISHMENT_ID     numeric(8,0) not null,
+   primary key (CATEGORY_ID, ESTABLISHMENT_ID)
+);
 
 /*==============================================================*/
 /* Table : T_ACCOUNT                                            */
@@ -50,10 +56,10 @@ create table T_ACCOUNT
    ACCOUNT_ID           numeric(8,0) not null,
    ROLE_ID              numeric(8,0) not null,
    CIVILITY_ID          numeric(8,0) not null,
-   FIRST_NAME           varchar(50) not null,
-   LAST_NAME            varchar(50) not null,
-   LOGIN_ACCOUNT        varchar(40) not null,
-   PASSWORD_ACCOUNT     varchar(15) not null,
+   ACC_FIRST_NAME       varchar(50) not null,
+   ACC_LAST_NAME        varchar(50) not null,
+   ACC_LOGIN            varchar(40) not null,
+   ACC_PASSWORD         varchar(15) not null,
    primary key (ACCOUNT_ID)
 );
 
@@ -73,7 +79,8 @@ create table T_ACCOUNT_ADDRESS
 create table T_ACTIVITY
 (
    ACTIVITY_ID          numeric(8,0) not null,
-   CATEGORY_ACTIVITY    varchar(100) not null,
+   ACT_TITLE            varchar(60),
+   ACT_REFERENCE        varchar(1200),
    primary key (ACTIVITY_ID)
 );
 
@@ -86,10 +93,10 @@ create table T_ADDRESS
    REGION_ID            numeric(8,0) not null,
    COUNTRY_ID           numeric(8,0) not null,
    ESTABLISHMENT_ID     numeric(8,0),
-   STREET_NUMBER        varchar(6) not null,
-   STREET_NAME          varchar(50) not null,
-   CITY_NAME            varchar(50) not null,
-   POSTAL_CODE          varchar(8),
+   ADD_STREET_NUMBER    varchar(6) not null,
+   ADD_STREET_NAME      varchar(50) not null,
+   ADD_CITY_NAME        varchar(50) not null,
+   ADD_POSTAL_CODE      varchar(8),
    primary key (ADDRESS_ID)
 );
 
@@ -100,12 +107,12 @@ create table T_BILL_DETAILS
 (
    BILL_DETAILS_ID      numeric(8,0) not null,
    BOOKING_ID           numeric(8,0) not null,
-   DATE_PAYMENT         datetime not null,
-   MEANS_PAYMENT        varchar(20) not null,
-   VALID_PAYMENT        integer not null,
-   PRICE_BOOKING        decimal not null,
-   ADDITIONAL_COSTS     decimal,
-   PRICE_TOTAL          decimal not null,
+   BIL_DATE_PAYMENT     datetime not null,
+   BIL_MEANS_PAYMENT    varchar(20) not null,
+   BIL_VALID_PAYMENT    varchar(10) not null,
+   BIL_PRICE_BOOKING    decimal not null,
+   BIL_ADDITIONAL_COSTS decimal,
+   BIL_PRICE_TOTAL      decimal not null,
    primary key (BILL_DETAILS_ID)
 );
 
@@ -117,11 +124,11 @@ create table T_BOOKING
    BOOKING_ID           numeric(8,0) not null,
    ACCOUNT_ID           numeric(8,0) not null,
    ESTABLISHMENT_ID     numeric(8,0) not null,
-   DATE_BOOKING         datetime not null,
-   DATE_START_BOOKING   date not null,
-   DATE_END_BOOKING     date not null,
-   NUMBER_PERSONS       integer not null,
-   AVAILABILITY         integer not null,
+   BOO_DATE             datetime not null,
+   BOO_DATE_START       date not null,
+   BOO_DATE_END         date not null,
+   BOO_NUMBER_PERSONS   integer not null,
+   BOO_AVAILABILITY     integer not null,
    primary key (BOOKING_ID)
 );
 
@@ -131,7 +138,7 @@ create table T_BOOKING
 create table T_CATEGORY
 (
    CATEGORY_ID          numeric(8,0) not null,
-   THEME                varchar(30) not null,
+   CAT_THEME            varchar(30) not null,
    primary key (CATEGORY_ID)
 );
 
@@ -141,22 +148,8 @@ create table T_CATEGORY
 create table T_CIVILITY
 (
    CIVILITY_ID          numeric(8,0) not null,
-   LIB_CIVILITY         varchar(20) not null,
+   CIV_LIBELLE          varchar(20) not null,
    primary key (CIVILITY_ID)
-);
-
-/*==============================================================*/
-/* Table : T_CONTACT                                            */
-/*==============================================================*/
-create table T_CONTACT
-(
-   CONTACT_ID           numeric(8,0) not null,
-   SUBJECT_ID           numeric(8,0) not null,
-   EMAIL_ID             numeric(8,0) not null,
-   MESSAGE              text not null,
-   DATE_REQUEST         date not null,
-   DATE_TREATMENT       date,
-   primary key (CONTACT_ID)
 );
 
 /*==============================================================*/
@@ -165,8 +158,8 @@ create table T_CONTACT
 create table T_COUNTRY
 (
    COUNTRY_ID           numeric(8,0) not null,
-   CODE_COUNRTY         varchar(5) not null,
-   LIB_COUNTRY          varchar(50) not null,
+   COU_CODE             varchar(5) not null,
+   COU_LIBELLE          varchar(50) not null,
    primary key (COUNTRY_ID)
 );
 
@@ -178,8 +171,8 @@ create table T_EMAIL
    EMAIL_ID             numeric(8,0) not null,
    ACCOUNT_ID           numeric(8,0),
    ESTABLISHMENT_ID     numeric(8,0),
-   PROFESSIONAL         varchar(10),
-   EMAIL                varchar(40) not null,
+   EMA_PROFESSIONAL     varchar(10),
+   EMA_EMAIL            varchar(40) not null,
    primary key (EMAIL_ID)
 );
 
@@ -189,11 +182,10 @@ create table T_EMAIL
 create table T_ESTABLISHMENT
 (
    ESTABLISHMENT_ID     numeric(8,0) not null,
-   CATEGORY_ID          numeric(8,0),
    ADDRESS_ID           numeric(8,0) not null,
-   NAME_ESTABLISHMENT   varchar(100) not null,
-   DESCRIPTIVE          text,
-   CAPACITY             integer not null,
+   EST_NAME             varchar(100) not null,
+   EST_DESCRIPTIVE      varchar(1200),
+   EST_CAPACITY         integer not null,
    primary key (ESTABLISHMENT_ID)
 );
 
@@ -226,7 +218,7 @@ create table T_MEDIA
    ACTIVITY_ID          numeric(8,0),
    ESTABLISHMENT_ID     numeric(8,0),
    SERVICE_ID           numeric(8,0),
-   PICTURE_CONTENT      blob not null,
+   MED_PICTURE          blob not null,
    primary key (MEDIA_ID)
 );
 
@@ -236,7 +228,8 @@ create table T_MEDIA
 create table T_NEWSLETTER
 (
    SUBSCRIBER_ID        numeric(8,0) not null,
-   EMAIL_SUBSCRIBER     varchar(40) not null,
+   NEW_NAME             varchar(40) not null,
+   NEW_EMAIL            varchar(40) not null,
    primary key (SUBSCRIBER_ID)
 );
 
@@ -248,9 +241,9 @@ create table T_PHONE
    PHONE_ID             numeric(8,0) not null,
    ESTABLISHMENT_ID     numeric(8,0),
    ACCOUNT_ID           numeric(8,0),
-   PROFESSIONAL         varchar(10),
-   NUM_PHONE            varchar(15) not null,
-   PHONE_TYPE           varchar(15) not null,
+   PHO_PROFESSIONAL     varchar(10),
+   PHO_NUMERO           varchar(15) not null,
+   PHO_TYPE             varchar(15) not null,
    primary key (PHONE_ID)
 );
 
@@ -261,8 +254,8 @@ create table T_REGION
 (
    REGION_ID            numeric(8,0) not null,
    COUNTRY_ID           numeric(8,0) not null,
-   CODE_REGION          varchar(5) not null,
-   LIB_REGION           varchar(50) not null,
+   REG_CODE             varchar(5) not null,
+   REG_LIBELLE          varchar(50) not null,
    primary key (REGION_ID)
 );
 
@@ -272,7 +265,7 @@ create table T_REGION
 create table T_ROLE
 (
    ROLE_ID              numeric(8,0) not null,
-   LIB_ROLE             varchar(20) not null,
+   ROL_LIBELLE          varchar(20) not null,
    primary key (ROLE_ID)
 );
 
@@ -282,32 +275,16 @@ create table T_ROLE
 create table T_SERVICE
 (
    SERVICE_ID           numeric(8,0) not null,
-   CATEGORY_SERVICE     varchar(100) not null,
+   SER_TITLE            varchar(60),
+   SER_REFERENCE        varchar(1200),
    primary key (SERVICE_ID)
 );
 
-/*==============================================================*/
-/* Table : T_SPECIAL_ATTENTION                                  */
-/*==============================================================*/
-create table T_SPECIAL_ATTENTION
-(
-   SPECIAL_ATTENTION_ID numeric(8,0) not null,
-   SERVICE_ID           numeric(8,0),
-   ACTIVITY_ID          numeric(8,0),
-   TITLE                varchar(100) not null,
-   REFERENCE            text not null,
-   primary key (SPECIAL_ATTENTION_ID)
-);
+alter table ASSOCIATION_25 add constraint FK_ASSOCIATION_26 foreign key (CATEGORY_ID)
+      references T_CATEGORY (CATEGORY_ID) on delete restrict on update restrict;
 
-/*==============================================================*/
-/* Table : T_SUBJECT                                            */
-/*==============================================================*/
-create table T_SUBJECT
-(
-   SUBJECT_ID           numeric(8,0) not null,
-   LIB_SUBJECT          varchar(20) not null,
-   primary key (SUBJECT_ID)
-);
+alter table ASSOCIATION_25 add constraint FK_ASSOCIATION_27 foreign key (ESTABLISHMENT_ID)
+      references T_ESTABLISHMENT (ESTABLISHMENT_ID) on delete restrict on update restrict;
 
 alter table T_ACCOUNT add constraint FK_IS_A foreign key (ROLE_ID)
       references T_ROLE (ROLE_ID) on delete restrict on update restrict;
@@ -339,12 +316,6 @@ alter table T_BOOKING add constraint FK_ASSOCIATION_21 foreign key (ESTABLISHMEN
 alter table T_BOOKING add constraint FK_MADE foreign key (ACCOUNT_ID)
       references T_ACCOUNT (ACCOUNT_ID) on delete restrict on update restrict;
 
-alter table T_CONTACT add constraint FK_CONCERNED foreign key (SUBJECT_ID)
-      references T_SUBJECT (SUBJECT_ID) on delete restrict on update restrict;
-
-alter table T_CONTACT add constraint FK_RELATED_TO foreign key (EMAIL_ID)
-      references T_EMAIL (EMAIL_ID) on delete restrict on update restrict;
-
 alter table T_EMAIL add constraint FK_ASSOCIATION_22 foreign key (ESTABLISHMENT_ID)
       references T_ESTABLISHMENT (ESTABLISHMENT_ID) on delete restrict on update restrict;
 
@@ -353,9 +324,6 @@ alter table T_EMAIL add constraint FK_JOIN_BY foreign key (ACCOUNT_ID)
 
 alter table T_ESTABLISHMENT add constraint FK_ASSOCIATION_23 foreign key (ADDRESS_ID)
       references T_ADDRESS (ADDRESS_ID) on delete restrict on update restrict;
-
-alter table T_ESTABLISHMENT add constraint FK_ASSOCIATION_26 foreign key (CATEGORY_ID)
-      references T_CATEGORY (CATEGORY_ID) on delete restrict on update restrict;
 
 alter table T_ESTABLISHMENT_ACTIVITY add constraint FK_POSSESSES foreign key (ACTIVITY_ID)
       references T_ACTIVITY (ACTIVITY_ID) on delete restrict on update restrict;
@@ -386,12 +354,3 @@ alter table T_PHONE add constraint FK_REGISTRED foreign key (ESTABLISHMENT_ID)
 
 alter table T_REGION add constraint FK_SE_SITUE_DANS_ foreign key (COUNTRY_ID)
       references T_COUNTRY (COUNTRY_ID) on delete restrict on update restrict;
-
-alter table T_SPECIAL_ATTENTION add constraint FK_ANNOTATES foreign key (SERVICE_ID)
-      references T_SERVICE (SERVICE_ID) on delete restrict on update restrict;
-
-alter table T_SPECIAL_ATTENTION add constraint FK_REFERTENCES foreign key (ACTIVITY_ID)
-      references T_ACTIVITY (ACTIVITY_ID) on delete restrict on update restrict;
-
-
-# <a href="https://github.com/ayns789/Voyage_Assistance/wiki">REVENIR A LA PAGE D'ACCUEIL</a>
